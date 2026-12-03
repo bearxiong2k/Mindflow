@@ -5,11 +5,12 @@ meaning alongside ordinary files and Git. It selects useful files and folders,
 keeps their names and hierarchy grounded in the filesystem, and adds stable
 identities, sparse relationships, and an explicit account of what remains open.
 
-**[2026.11.23 source beta](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.11.23)** is a GitHub prerelease.
+**[2026.12.3 source beta](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.12.3)** is a GitHub prerelease.
 It includes source and the optional Structuralist skill; no packaged macOS
 download is required.
-This publication adds Reader window pinning and font controls, Event registration
-through reviewed proposals, and warnings for common Event authoring mistakes.
+This publication unifies Structuralist into a lean four-reference practice with
+conservation-backed trimming guidance and adds Codex and Antigravity skill
+packaging.
 
 ## What it provides
 
@@ -31,7 +32,7 @@ system. It creates no background process or additional project state.
 With Git and the Rust build prerequisites in [Installation](docs/installation.md):
 
 ```sh
-git clone --branch v2026.11.23 https://github.com/bearxiong2k/Mindflow.git
+git clone --branch v2026.12.3 https://github.com/bearxiong2k/Mindflow.git
 cd Mindflow
 cargo install --locked --path . --bin mindflow
 mindflow --version
@@ -41,8 +42,8 @@ mindflow topology probe docs --depth 1 --max-nodes 128 --mermaid
 mindflow topology read docs/semantics.md
 ```
 
-You can also download the [source archive](https://github.com/bearxiong2k/Mindflow/archive/refs/tags/v2026.11.23.tar.gz) or choose
-source and skill assets from the [prerelease](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.11.23). From an extracted source
+You can also download the [source archive](https://github.com/bearxiong2k/Mindflow/archive/refs/tags/v2026.12.3.tar.gz) or choose
+source and skill assets from the [prerelease](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.12.3). From an extracted source
 root, start at `cargo install` above. The conditional command creates the Git
 worktree needed to inspect its bundled Region; it leaves an existing `.git`
 entry untouched. Cargo installation itself does not require Git history.
@@ -93,6 +94,6 @@ package belong to one source release.
 - [Release history](CHANGELOG.md) and [source provenance](release-source.json)
 
 The laboratory remains the implementation authority; this repository receives
-reviewed source releases and owns these public guides. Software uses MPL-2.0,
-documentation uses CC BY 4.0, and the reusable recipe assets use CC0-1.0. See
+reviewed source releases and owns these public guides. Software uses MPL-2.0
+and documentation uses CC BY 4.0. See
 [the license map](LICENSES/README.md) for exact scopes and attribution.

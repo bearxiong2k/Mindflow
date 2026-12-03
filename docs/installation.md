@@ -1,20 +1,20 @@
 # Installation
 
-The [2026.11.23 beta prerelease](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.11.23) ships source and the complete
+The [2026.12.3 beta prerelease](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.12.3) ships source and the complete
 Structuralist package. It does not provide prebuilt native applications.
-The CLI and app report version `2026.11.23`.
+The CLI and app report version `2026.12.3`.
 
 ## Get the source
 
 Clone the public repository at the release tag:
 
 ```sh
-git clone --branch v2026.11.23 https://github.com/bearxiong2k/Mindflow.git
+git clone --branch v2026.12.3 https://github.com/bearxiong2k/Mindflow.git
 cd Mindflow
 ```
 
-Alternatively, download and extract the [tagged source archive](https://github.com/bearxiong2k/Mindflow/archive/refs/tags/v2026.11.23.tar.gz)
-or the source asset from the [prerelease page](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.11.23), then open a terminal
+Alternatively, download and extract the [tagged source archive](https://github.com/bearxiong2k/Mindflow/archive/refs/tags/v2026.12.3.tar.gz)
+or the source asset from the [prerelease page](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.12.3), then open a terminal
 in its extracted root. Use the tagged Git checkout for the optional GUI build
 and for Git-history inspection.
 
@@ -34,7 +34,7 @@ mindflow --version
 
 Cargo installs into its configured binary directory, normally `~/.cargo/bin`.
 Ensure that directory is on `PATH`. `mindflow --version` must report release
-`2026.11.23` and format `2026-10-27`. Installation does not change another
+`2026.12.3` and format `2026-10-27`. Installation does not change another
 project. Cargo installation works from a source archive without `.git`.
 
 Mindflow project inspection requires a Git worktree. For an extracted archive,
@@ -59,10 +59,12 @@ With Python 3 available, run from the same checkout:
 ./distribution/install-structuralist.sh --check
 ```
 
-The default destination is `~/.agents/skills/structuralist`. The installer
-refuses to overwrite an existing directory; `--check` compares its complete
-contents with this source package. For another agent's skill location, pass
-its exact destination directory:
+The default destination is `~/.agents/skills/structuralist` (Codex). Use
+`--harness antigravity` to install the synchronized Antigravity variant to
+`~/.gemini/config/skills/structuralist`. The installer refuses to overwrite an
+existing directory; `--check` compares its complete contents with this source
+package. For another agent's skill location, pass its exact destination
+directory:
 
 ```sh
 ./distribution/install-structuralist.sh /path/to/agent/skills/structuralist
@@ -70,7 +72,7 @@ its exact destination directory:
 ```
 
 You can also copy the complete `skills/structuralist/` directory yourself.
-Preserve its instructions, references, assets, and agent metadata together.
+Preserve its instructions, references, and agent metadata together.
 Confirm that Structuralist appears in the agent's skill selector; refresh or
 restart the agent if needed. Invoke `$structuralist` explicitly. Installation
 neither initializes nor authorizes changes to a consuming project. See

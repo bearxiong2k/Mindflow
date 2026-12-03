@@ -4,6 +4,33 @@ This file records user-visible changes in the official Mindflow release
 entrance. Living design and implementation development occurs in a separate
 private laboratory; this repository receives reviewed source releases.
 
+## [2026.12.3](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.12.3) — Unified Structuralist, trim practice, and cross-harness packaging prerelease
+
+- Unifies Structuralist into one concise entrypoint (`SKILL.md`) and four
+  focused references (`documentation-practice.md`, `structural-lenses.md`,
+  `trim-practice.md`, and `mindflow-operations.md`), retiring the former
+  fictional Fieldbook recipe assets and redundant pattern splits.
+- Distills general conservation-backed trimming and `trim_manual/` practice
+  into `references/trim-practice.md`, covering governance self-pollution,
+  cross-layer thesis/contract/spec/sidecar drift, flooded steering and
+  premature gate migration, Event summary versus rare mature-batch
+  consolidation, shadow coverage bookkeeping, and generated/build workspace
+  hygiene.
+- Adds upstream drift-prevention rules to `documentation-practice.md` and
+  `structural-lenses.md` for deliverable sidecars, claim-matched evidence
+  gates, governance stability, and change-amplification diagnostics.
+- Adds a synchronized Antigravity skill variant (`skills/antigravity/structuralist/`)
+  and `--harness codex|antigravity` support in `distribution/install-structuralist.sh`,
+  preserving explicit-only activation and minimal ambient context cost across
+  harnesses.
+
+The CLI and app report `2026.12.3`; project format remains `2026-10-27`.
+Existing current-format projects need no conversion, and installation does not
+change their recorded adoption. Source and standalone Structuralist archives
+include installation guidance, license notices, and SHA-256 checksums. The
+optional GUI is built locally; no prebuilt application is included. The existing
+[beta limitations](https://github.com/bearxiong2k/Mindflow/blob/v2026.12.3/docs/gui.md#beta-limitations) still apply.
+
 ## [2026.11.23](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.11.23) — Reader and Event authoring prerelease
 
 - Adds Reader window pinning to keep a selected Reader above other windows.

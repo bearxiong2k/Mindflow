@@ -10,8 +10,7 @@ specific notice.
 | First-party software, tests, build and machine configuration, Mindflow carriers, app artwork, and agent metadata | [MPL-2.0](../LICENSE) |
 | First-party Markdown documentation outside the personal-practice assets, including manuals, project documentation, skill instructions, and references | [CC BY 4.0](CC-BY-4.0.txt) |
 | Every first-party file under `skills/integrate-mindflow/assets/personal-practice/` | [CC0-1.0](CC0-1.0.txt) |
-| Imported Structuralist Markdown under `skills/structuralist/`, including `SKILL.md` and `references/` | [CC BY 4.0](CC-BY-4.0.txt), with original attribution to Structuralist contributors |
-| Every imported file under `skills/structuralist/assets/recipe/` | [CC0-1.0](CC0-1.0.txt) |
+| Imported and living Structuralist Markdown under `skills/structuralist/` and `skills/antigravity/structuralist/`, including `SKILL.md` and `references/` | [CC BY 4.0](CC-BY-4.0.txt), with original attribution to Structuralist contributors |
 | Imported Structuralist agent metadata and adapted package-validation scripts | [MPL-2.0](../LICENSE) |
 
 For CC BY material, attribute “Mindflow contributors,” link to the source and

@@ -3,9 +3,18 @@ set -euo pipefail
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 test_root="$(mktemp -d "${TMPDIR:-/tmp}/mindflow-skill-install.XXXXXX")"
 trap 'rm -rf "$test_root"' EXIT
-destination="$test_root/agent skills/structuralist"
-bash "$script_dir/install-structuralist.sh" "$destination"
-bash "$script_dir/install-structuralist.sh" --check "$destination"
+
+for harness in codex antigravity; do
+  destination="$test_root/$harness/agent skills/structuralist"
+  bash "$script_dir/install-structuralist.sh" --harness "$harness" "$destination"
+  bash "$script_dir/install-structuralist.sh" --harness "$harness" --check "$destination"
+  if [[ "$harness" == "antigravity" && -e "$destination/agents" ]]; then
+    echo "error: antigravity variant included Codex-only agents metadata" >&2
+    exit 1
+  fi
+done
+
+destination="$test_root/codex/agent skills/structuralist"
 if bash "$script_dir/install-structuralist.sh" "$destination" >/dev/null 2>&1; then
   echo "error: installer replaced an existing skill" >&2
   exit 1

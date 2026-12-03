@@ -1,97 +1,94 @@
 ---
 name: structuralist
-description: Use Mindflow's explicitly invoked future-facing Evolve methodology to understand or transform a project's natural-language system after locating it within the wider project. For project-level meaning, organization, relations, or evolution; not Mindflow installation or ordinary prose editing.
+description: Organize and evolve a project's natural-language system alongside its code, evidence, and Mindflow SOE Region.
 ---
 
 # Structuralist
 
-Structuralist helps a project understand and transform its natural-language
-system. Its five patterns sharpen judgment without prescribing a document tree
-or turning the future into Mindflow state.
+Structuralist is Mindflow's opinionated methodology for keeping a changing
+project understandable enough to steer. It treats a project as a living coupling
+of **governing commitments** (purpose, design principles, behavioral contracts),
+**formal realizations** (code, schemas, build rules, automated checks), and
+**scoped evidence** (observations, benchmarks, conditions, claim limits, and
+counterevidence) over ordinary files and Git.
 
-Let new or reforming meaning expand where its uncertainty can be understood.
-Use the highest relevant interpretive position for the consequence at issue,
-not automatically the broadest owner. As consequences settle, absorb them into
-their current owners and formal realizations, then release provisional residue
-after checking that necessary meaning survived. Evidence may reopen governing
-meaning through explicit reform. Durable insight may remain interpretive, peer
-perspectives may remain plural, and exact corrections may stay local.
+## Orient to the project before acting
 
-## Locate the system within the project
+1. Resolve the target root, check `git status`, and read `AGENTS.md` plus any
+   local documentation guidance (`DOCUMENTATION.md` or project overview).
+2. Establish what the project builds or operates. Separate the language through
+   which the project governs and evolves itself from natural-language
+   deliverables it ships (user manuals, prompt templates, skill packages). When
+   one file genuinely serves both roles, preserve both obligations explicitly.
+3. Inspect the Mindflow Region if `MINDFLOW.yaml` is present:
+   - Start bounded: `mindflow topology probe [DIR] --depth 1 --max-nodes 128
+     --mermaid` for structure and incident relationships, `mindflow opening show
+     --json` for active concerns, and `mindflow topology read ID_OR_PATH` for
+     exact owner prose. Use `mindflow status --json` only when full-Region
+     orientation is needed.
+   - If `MINDFLOW.yaml` is absent, work directly on the project's ordinary files;
+     initialize a Region (`mindflow init`) only when asked to set up Mindflow.
 
-Resolve the target root, read local instructions and Git state, and establish
-what the project produces or operates and who owns the affected meaning.
-Inspect enough of the present system and its dependencies to understand the
-task; do not infer the whole from filenames or a search sample.
+## Core Structuralist working rules
 
-Read how the project currently directs this kind of work. Its maintained
-instructions and authorized human direction govern goals, methods, evidence,
-and stopping conditions. Help revise that practice when the task calls for it.
-Project-local design and guidance take priority over the recipe's working
-defaults; a change in phase or problem can call for different methods.
+- **Metabolic evolution:** Let genuinely uncertain or reforming ideas *expand*
+  at the highest relevant interpretive owner capable of holding their ambiguity
+  honestly (local to the consequence at issue, not mechanically the broadest
+  file). Once judgment settles, *absorb* consequences into exact contracts,
+  subordinate specs, formal implementations, and checks, then *release*
+  provisional scaffolding after verifying semantic conservation. Let surprising
+  formal or empirical results reopen upstream commitments explicitly rather than
+  drifting silently.
+- **One owner, scaled by pressure:** Give each commitment one current owner and
+  link rather than duplicate. Combine responsibilities in one or two files when
+  a project is small; split dedicated folders (`profiles/`, `canonical_docs/`,
+  `specs/`, `long_term_steering/`, `evolve/`, `deferred_questions/`,
+  `temp_scaffold/`, `trim_manual/`) only when distinct readers, authorities, or
+  change cadences create real structural overload—never from length or template
+  symmetry alone. Respect coherent naming already established in the repository
+  unless asked to reorganize, and record active ownership/routing rules in the
+  project's own guidance so the repo remains self-explanatory without this skill.
+- **Premises, commitments, and evidence stay distinct:** Separate the basis for
+  starting work from the scoped evidence needed to claim an outcome. Keep
+  conditions, limits, and counterevidence alongside observations. Accidental
+  code behavior does not silently become the contract, and narrow wins do not
+  become universal rules without explicit reform.
+- **Write for the owner's reader:** Lead each document with the problem, causal
+  reasoning, tradeoffs, and consequences its reader needs; move dense mechanical
+  inventories downward when they obscure that argument.
 
-Distinguish the language through which the project understands, directs, and
-evolves itself from the artifacts it produces. A template, manual, or other
-textual deliverable does not become project authority merely because it is
-rich in language. Recognize genuine dual roles explicitly. If no distinct
-project document system exists, preserve that finding; construct one only when
-authorized.
+## Load only the focused reference needed
 
-## Select only relevant patterns
+- Read [documentation-practice.md](references/documentation-practice.md) when
+  structuring or reviewing documentation layers, routing changes across prose
+  and code, handling evidence/scaffolds/deferred choices, or checking
+  completion.
+- Read [structural-lenses.md](references/structural-lenses.md) when untangling
+  mixed concepts, diagnosing structural overload, choosing file or SOE
+  boundaries, or planning an expansion or absorption move.
+- Read [trim-practice.md](references/trim-practice.md) when tightening drifted
+  documentation, cleaning up flooded steering/history/coverage bookkeeping/build
+  workspaces, or distilling a recurring drift pattern into `trim_manual/`.
+- Read [mindflow-operations.md](references/mindflow-operations.md) whenever
+  reading, curating, or mutating `MINDFLOW.yaml`, `Structure`, `Opening`,
+  `Evolve` ([Event authoring](references/mindflow-operations.md#authoring-events-and-summaries)),
+  `Anchors`, or `qc` observations.
 
-- Read [distinction](references/patterns/distinction.md) when meanings may need
-  to separate, combine, or become clearer.
-- Read [position and relation](references/patterns/position-and-relation.md)
-  when boundaries, placement, authority, dependency, navigation, or feedback
-  matter.
-- Read [perspective](references/patterns/perspective.md) when the same subject
-  needs different questions, audiences, or levels.
-- Read [temporality](references/patterns/temporality.md) when current,
-  developing, settled, provisional, unresolved, or historical meanings differ.
-- Read [transformation](references/patterns/transformation.md) when choosing
-  an expansion, absorption, reconciliation, migration, refactor, or trim.
+## Scope, escalation, and verification
 
-Compose patterns when needed. For structural overload, start with distinction,
-position and relation, and transformation. Overload means responsibilities need
-independent authority or change surfaces; length, age, density, or departure
-from the recipe alone never justifies a split or trim.
-
-## Realize the practice when needed
-
-Use [recipe.md](references/recipe.md), **A Working Guide to Project
-Documentation**, when establishing or improving documentation practice. It
-states the maintainer's working defaults for organization, authority, change
-routing, development, writing, and completion, with Fieldbook as an illustration.
-Apply the relevant guidance within the project's own design; keep adopted
-choices at their local owners. One responsibility does not require the whole
-arrangement or its example files.
-
-Use [practice-realization.md](references/practice-realization.md) for exact
-Mindflow operations and navigation checks. A bounded Event authoring or
-summarization task can go directly to its
-[Event guidance](references/practice-realization.md#authoring-event-discussions-and-summaries);
-load a pattern only when a substantive judgment needs it.
-
-Inspect `assets/recipe/` only for requested materialization or adaptation. The
-example illustrates choices; it supplies neither a target project's history
-nor permission to create files.
-
-## Keep the work locally grounded
-
-- Follow the project's authority and preserve pre-existing work. The recipe
-  supplies defaults; deliberately adopted local guidance owns the resulting
-  practice. Conversation and generated views do not govern the project.
-- Explicit invocation selects a method, not mutation permission. Within an
-  authorized scope, make ordinary semantics-preserving repairs directly. Seek
-  the proper authority when a choice would redirect the project, weaken a
-  commitment, resolve protected uncertainty, or affect an out-of-scope artifact.
-- After changes, check that consequences reached their owners, necessary
-  evidence and uncertainty remain visible, and removed material had no unique
-  obligation. Validate the Region when present, affected links, and the complete
-  diff. For Structure changes, also perform the
-  [navigation review](references/practice-realization.md#checking-navigable-relationships).
-- Report unresolved choices and any incomplete validation. Recover only known
-  invocation-owned edits; leave a reviewable diff when recovery is ambiguous.
-
-Keep the invocation bounded to this request. Leave no watcher or private project
-model. Do not infer authorization for migration, commits, pushes, or later work.
+- Match action to the user's request: stay read-only when asked to assess or
+  diagnose; when asked to make changes, update affected prose, `MINDFLOW.yaml`,
+  and in-scope code/tests coherently.
+- Pause and surface the choice when a move would redirect project purpose,
+  weaken an accepted commitment, settle an open design tradeoff, or modify
+  out-of-scope artifacts. When a user pairs clear intent with a suboptimal
+  structural mechanism, preserve the intent and propose the cleaner structure.
+- Before finishing edits, verify that:
+  1. every changed meaning has one owner and no removed text carried a unique
+     obligation, caveat, or unresolved choice;
+  2. local Markdown links and `#anchor` fragments resolve;
+  3. when `MINDFLOW.yaml` exists, `mindflow check --json` passes and changed
+     folders pass the [navigation review](references/mindflow-operations.md#checking-navigable-relationships);
+     and
+  4. relevant formal checks pass and the full `git diff` is clean and bounded to
+     this request (no automatic commits, pushes, or background watchers).

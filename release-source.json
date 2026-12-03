@@ -1,16 +1,16 @@
 {
   "format": 2,
-  "release": "2026.11.23",
+  "release": "2026.12.3",
   "source_repository": "https://github.com/bearxiong2k/Mindflow-lab",
-  "source_revision": "f00c56f00a518da3f919db8bc86e67c91f1d4bd2",
-  "source_tree": "56649a014278aa98956ac8320cdffcab3be00998",
+  "source_revision": "cdc096741383b6b71af6dfe9d37bc4411a943ed0",
+  "source_tree": "201b826be9849b034c9729f26f8f08478282e7d4",
   "promoted_files": ".mindflow-promoted-files",
   "components": {
-    "core_cli": "2026.11.23",
-    "gui": "2026.11.23",
+    "core_cli": "2026.12.3",
+    "gui": "2026.12.3",
     "structuralist": {
       "package": "structuralist",
-      "version": "2026.11.23",
+      "version": "2026.12.3",
       "path": "skills/structuralist"
     }
   }

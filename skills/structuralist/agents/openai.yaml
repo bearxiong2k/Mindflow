@@ -1,6 +1,6 @@
 interface:
   display_name: "Structuralist"
-  short_description: "Locate and evolve project language systems"
-  default_prompt: "Use $structuralist to understand this project, locate its project-level natural-language system, and evolve it through relevant structural patterns."
+  short_description: "Organize and evolve projects with Mindflow"
+  default_prompt: "Use $structuralist to orient to this project, organize or evolve its documentation and Mindflow Region, and align commitments, code, and evidence."
 policy:
   allow_implicit_invocation: false

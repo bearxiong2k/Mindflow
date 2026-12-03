@@ -11,20 +11,18 @@ Core, CLI, and GUI work without it.
 
 ## Install the complete package
 
-The [2026.11.23 prerelease](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.11.23) includes the complete package
+The [2026.12.3 prerelease](https://github.com/bearxiong2k/Mindflow/releases/tag/v2026.12.3) includes the complete package
 in its source and offers a separate skill archive:
 
 ```text
 skills/structuralist/
 ├── SKILL.md
 ├── agents/openai.yaml
-├── references/
-│   ├── patterns/
-│   ├── practice-realization.md
-│   └── recipe.md
-└── assets/recipe/
-    ├── compact/
-    └── extensions/
+└── references/
+    ├── documentation-practice.md
+    ├── mindflow-operations.md
+    ├── structural-lenses.md
+    └── trim-practice.md
 ```
 
 With Python 3, run from this source checkout:
@@ -34,10 +32,11 @@ With Python 3, run from this source checkout:
 ./distribution/install-structuralist.sh --check
 ```
 
-The default destination is `~/.agents/skills/structuralist`. Codex supports
-user skills under `~/.agents/skills` and explicit `$skill` invocation; this
-package disables implicit invocation. See the official
-[skill documentation](https://learn.chatgpt.com/docs/build-skills).
+The default harness is Codex (`~/.agents/skills/structuralist`), which disables
+implicit invocation via `agents/openai.yaml`. See the official
+[skill documentation](https://learn.chatgpt.com/docs/build-skills). For
+Antigravity, pass `--harness antigravity` to install the synchronized minimal-
+frontmatter variant to `~/.gemini/config/skills/structuralist`.
 
 The installer refuses any existing destination. Inspect an existing copy before
 moving it aside; `--check` verifies that all installed files match this source.
@@ -48,7 +47,7 @@ pass the exact destination to the installer:
 ./distribution/install-structuralist.sh /path/to/agent/skills/structuralist
 ```
 
-For the separate skill archive, extract it and enter `structuralist-2026.11.23/`.
+For the separate skill archive, extract it and enter `structuralist-2026.12.3/`.
 Run the same `./distribution/install-structuralist.sh` and `--check` commands
 there. The archive includes its installer and license notices. For manual
 installation, copy its complete `skills/structuralist/` directory into your
@@ -76,46 +75,35 @@ Method selection does not itself authorize every possible project change.
 State the project, intended outcome, and editing scope. Ordinary project
 instructions and human decisions remain authoritative afterward.
 
-## Recipe and adoption
+## Unified practice and adoption
 
-The five patterns remain distinction, position and relation, perspective,
-temporality, and transformation. The guidance loads only what the task needs;
-ordinary Event authoring can go directly to its focused instructions.
+Structuralist integrates five diagnostic lenses—distinction, position and
+relation, perspective, temporality, and transformation
+([structural-lenses.md](../skills/structuralist/references/structural-lenses.md))—directly
+into one documentation and SOE practice that loads only the focused reference
+needed for the task:
 
-Events preserve developing questions, alternatives, evidence, and decisions.
-A summary explains how finer Events belong together and what remains open;
-accepted commitments stay with current owners. Folding retains access to
-reasoning. Consolidating or removing it requires preserving meaningful evidence
-and uncertainty, not merely hiding detail.
+- [documentation-practice.md](../skills/structuralist/references/documentation-practice.md)
+  covers the ten documentation responsibilities, compact-to-layered scaling by
+  real pressure, change routing, claim-matched evidence gates, disposable
+  deliverable sidecars, reader-focused writing, and completion checks.
+- [trim-practice.md](../skills/structuralist/references/trim-practice.md)
+  covers conservation-backed trimming across six recurring drift patterns
+  (governance self-pollution, cross-layer thesis/contract/spec/sidecar drift,
+  flooded steering and premature gate migration, Event summary versus rare
+  mature-batch consolidation, shadow coverage bookkeeping, and generated/build
+  workspace hygiene) and how to distill a project-local `trim_manual/`.
+- [mindflow-operations.md](../skills/structuralist/references/mindflow-operations.md)
+  covers format `2026-10-27` CLI navigation, Region curation, `register-event`,
+  summaries, optional Opening transitions, Anchors, `qc` cues, and navigation
+  checks.
 
 The project's maintained guidance determines goals, methods, evidence, and
-stopping conditions. Structuralist helps an agent follow and, when requested,
-revise that practice. A repair, exploratory inquiry, or operational problem can
-use different methods and need no new Event, continuing steer, or scaffold.
-
-The [recipe](../skills/structuralist/references/recipe.md), **A Working Guide to
-Project Documentation**, gives the maintainer's preferred defaults for
-ownership, authority, change routing, writing, evidence, and completion. Its
-Mermaid Structure map shows the suggested folders, files, and relationships.
-Project-local design and maintained guidance take priority; adopted rules
-belong in the project's own documentation. Responsibilities can share files.
-
-The [compact Fieldbook example](../skills/structuralist/assets/recipe/compact/project.md)
-illustrates the guide through one bounded design cycle: a question, a paper walkthrough,
-changed understanding, accepted behavior and revised local practice, a summary,
-and remaining uncertainty. Its separate evidence account preserves observations
-and limits; Events interpret them and link consequences to their current owners.
-This fictional design exercise does not claim a working implementation or
-measured user outcomes. Its sequence is an example to adapt to the project's
-situation.
-
-The optional steering extension shows how a continuing concern can move into
-current Opening without changing Event history. Use the guide's ownership and
-change-routing rules to decide when a responsibility needs a separate owner.
-
-Use existing owners before adding files. These are fictional examples to adapt,
-not history to copy into a project. A small project may need only a few selected
-documents and no Opening or Event history yet.
+stopping conditions. Responsibilities share one or two files in small projects
+and split into dedicated folders only under genuine structural overload.
+Adopted ownership and routing rules belong in the project's own documentation
+(`AGENTS.md` or `DOCUMENTATION.md`) so the repository stays self-explanatory
+without Structuralist installed.
 
 [First use](quick-start.md) separates CLI setup, skill installation, and project
 adoption. The current format uses one manifest and filesystem-derived hierarchy.

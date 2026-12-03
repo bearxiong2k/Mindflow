@@ -77,7 +77,7 @@ keeps registry definitions in nested reading order.
 A discussion may remain unresolved. A summary explains the shared question,
 evidence, changed understanding, and what remains open; accepted commitments
 stay with their current owners. See [Project format](project-format.md) for the
-carrier and [Structuralist](structuralist.md#recipe-and-adoption) for the compact
+carrier and [Structuralist](structuralist.md#unified-practice-and-adoption) for the compact
 worked example. No Event is
 required merely because you edited a file or changed current Opening.
 
